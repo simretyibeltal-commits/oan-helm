@@ -10,6 +10,55 @@ notes are under `releases/<version>.yaml`.
 
 ## 2026-12-09
 
+### openg2p-livestock-registry 1.0.0-staging.7 (staging)
+
+- Name the header fields of the Farmer Registry's answer that differ (#302) (Centre-for-Open-Societal-Systems/livestock-registry@5f3c608df7b0)
+- Images and rollback: [releases/history/staging/openg2p-livestock-registry.md](releases/history/staging/openg2p-livestock-registry.md)
+
+## 2026-12-09
+
+### openg2p-livestock-registry 1.0.0-develop.14 (develop)
+
+- Name the header fields of the Farmer Registry's answer that differ (#302) (Centre-for-Open-Societal-Systems/livestock-registry@5f3c608df7b0)
+- Images and rollback: [releases/history/develop/openg2p-livestock-registry.md](releases/history/develop/openg2p-livestock-registry.md)
+
+## 2026-12-09
+
+### openg2p-cropsown-registry 1.0.0-develop.9 (develop)
+
+- Name the header fields of the Farmer Registry's answer that differ (#364) (Centre-for-Open-Societal-Systems/cropsown-regsitry@9c16dbaa7041)
+- Images and rollback: [releases/history/develop/openg2p-cropsown-registry.md](releases/history/develop/openg2p-cropsown-registry.md)
+
+## 2026-12-09
+
+### openg2p-livestock-registry 1.0.0-staging.5 (staging)
+
+- Name the check of the Farmer Registry's answer that failed (#300) (Centre-for-Open-Societal-Systems/livestock-registry@754d0a7f17c4)
+- Images and rollback: [releases/history/staging/openg2p-livestock-registry.md](releases/history/staging/openg2p-livestock-registry.md)
+
+## 2026-12-09
+
+### openg2p-livestock-registry 1.0.0-develop.13 (develop)
+
+- Name the check of the Farmer Registry's answer that failed (#300) (Centre-for-Open-Societal-Systems/livestock-registry@754d0a7f17c4)
+- Images and rollback: [releases/history/develop/openg2p-livestock-registry.md](releases/history/develop/openg2p-livestock-registry.md)
+
+## 2026-12-09
+
+### openg2p-cropsown-registry 1.0.0-develop.8 (develop)
+
+- Name the check of the Farmer Registry's answer that failed (#363) (Centre-for-Open-Societal-Systems/cropsown-regsitry@28141314b1d4)
+- Images and rollback: [releases/history/develop/openg2p-cropsown-registry.md](releases/history/develop/openg2p-cropsown-registry.md)
+
+## 2026-12-09
+
+### oan-campaigns-ui 0.0.0-staging.3 (staging)
+
+- Merge pull request #9 from arnavam/fix/staging-single-replica (Centre-for-Open-Societal-Systems/oan_campaign_manager_ui@c6a121655ed3)
+- Images and rollback: [releases/history/staging/oan-campaigns-ui.md](releases/history/staging/oan-campaigns-ui.md)
+
+## 2026-12-09
+
 ### openg2p-cropsown-registry 1.0.0-develop.7 (develop)
 
 - Name the reason when the Farmer lookup cannot be completed (#362) (Centre-for-Open-Societal-Systems/cropsown-regsitry@2e35fc0dd29b)

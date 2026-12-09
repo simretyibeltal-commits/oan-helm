@@ -511,6 +511,8 @@
   "develop/openg2p-cropsown-registry-1.0.0-develop.4.tgz": "4c017800603beb89a02bb4b85fe81a3048fa3b8ede19872c47f5e48ce1c117a9",
   "develop/openg2p-cropsown-registry-1.0.0-develop.6.tgz": "af3bfd520066cdab9c049d76623886e58aa213c3750c505c05515c2b72e2818b",
   "develop/openg2p-cropsown-registry-1.0.0-develop.7.tgz": "650c42b94a05abc3cd96d024dfa2da9abd7701e6d2f78a556f5f727fff335cb7",
+  "develop/openg2p-cropsown-registry-1.0.0-develop.8.tgz": "ab5b20f76fea1ab747f92a9ca11d5a56385cf12ce30da25bbedc008e46a99a36",
+  "develop/openg2p-cropsown-registry-1.0.0-develop.9.tgz": "e6134574ce937375b2e99ecd235737f89f24955164b11697c1e9eb23542ac572",
   "develop/openg2p-da-registry-0.0.0-develop.111.tgz": "9bc35f49941c73e6971f2827e09974344688553120e780cc076c9abfede410ca",
   "develop/openg2p-da-registry-0.0.0-develop.114.tgz": "1db2831bdb3bb7854d624e0f0f915770b124186a00f79ce918cc7e7af2a42287",
   "develop/openg2p-da-registry-0.0.0-develop.115.tgz": "6375109cb78b9c5b67cd7cd92d35a9094644e1d35a97454864410ad2c7e1a317",
@@ -663,6 +665,8 @@
   "develop/openg2p-livestock-registry-1.0.0-develop.10.tgz": "c2276c7880b76446684c2e539002ad2aaf0fd3a7ada45652b4903a6bfc9d4b73",
   "develop/openg2p-livestock-registry-1.0.0-develop.11.tgz": "94a3f1ca8df9d15743e1e15d5cfbe517237b1f86a6dfe7b6144c5c63bf8a19fc",
   "develop/openg2p-livestock-registry-1.0.0-develop.12.tgz": "110f36930494a910c19963c3cfce968a6354ce3c400f85fd346b957ee0288cc0",
+  "develop/openg2p-livestock-registry-1.0.0-develop.13.tgz": "bac3968636b46fbe21888caf9ee0963734b594e14e71066a4fd509ff2ddb70ab",
+  "develop/openg2p-livestock-registry-1.0.0-develop.14.tgz": "bca82bb7af2efffe31a7ea354cfb6ec4a5e42a5a855aced7c6cfc3a983784673",
   "develop/openg2p-livestock-registry-1.0.0-develop.226.tgz": "48e81306d89ac7c8f37ca8ac22c0174476c797d0a7aec130e12ec938139f9fa7",
   "develop/openg2p-livestock-registry-1.0.0-develop.227.tgz": "d2dfe2d5c4510a225998998d82fbd434f33f326e9fa5d5db2e2dbab28a5ab10a",
   "develop/openg2p-livestock-registry-1.0.0-develop.228.tgz": "25bdd75e6c92a75fb4804c1fdb3459b4d007c5e463bf6f32dc532c65d4a773fa",
@@ -717,6 +721,7 @@
   "staging/oan-campaigns-service-0.0.0-staging.7.tgz": "6651357800a5d57ea0c5802ddd9d0bf28dbc1d6fad839f27fb961a30109c3244",
   "staging/oan-campaigns-service-0.0.0-staging.8.tgz": "bc56afaa8d4d64911548889d3aecf1b275381f734c0dd8f85f4c0c5d2c490da2",
   "staging/oan-campaigns-ui-0.0.0-staging.2.tgz": "bd293620b21a78f263d1a68cfb53e3ae20a1ead8e719f546d5b59e1a19b2b698",
+  "staging/oan-campaigns-ui-0.0.0-staging.3.tgz": "765b5d3df10f0aaaabfe64c68135beac778007ff397782c586d8e32dc1bf9caa",
   "staging/oan-da-app-ui-0.0.1-staging.10.tgz": "85e30e48926011082262aa91b445059bf166deb045635366f26c6e9554fae896",
   "staging/oan-da-app-ui-0.0.1-staging.11.tgz": "47db812b5cc4b012465703ee61862639f67b4824f679095803a297434dc235a8",
   "staging/oan-da-app-ui-0.0.1-staging.12.tgz": "bdbe1c95b95315e402c75a24e9e144b5b01a26076514653dda064825167dc0f0",
@@ -842,5 +847,7 @@
   "staging/openg2p-livestock-registry-1.0.0-rc.484.tgz": "b27aa4f8d5f412f43bc7bf5e5c5dd0198f8ab8ddca8f5bdd56e2f5cb780c2f37",
   "staging/openg2p-livestock-registry-1.0.0-staging.2.tgz": "91d0ca5c3bb09551a988952563618dbabd97586eee7f5005a8f0a9e28872e612",
   "staging/openg2p-livestock-registry-1.0.0-staging.3.tgz": "e83a976efe9ad5c58649699f1a2527e77a7dafa8a65bb743492d13ec68899b40",
-  "staging/openg2p-livestock-registry-1.0.0-staging.4.tgz": "316fbd8eb6a1c679b47bcbba07d189f6431aec1c1f957fbbf26b5609968cfa06"
+  "staging/openg2p-livestock-registry-1.0.0-staging.4.tgz": "316fbd8eb6a1c679b47bcbba07d189f6431aec1c1f957fbbf26b5609968cfa06",
+  "staging/openg2p-livestock-registry-1.0.0-staging.5.tgz": "a969988f72028c9fd7743bfd3e5f40c0d8c159cbde274f0eff88765a50d627fe",
+  "staging/openg2p-livestock-registry-1.0.0-staging.7.tgz": "3815938ae516d82ee50ca7d8d25cf41dddcee014deef34d9a003b7b2ac403d69"
 }
